@@ -1,7 +1,20 @@
 window.CAU_DATA = {
-  snapshot: "2026-11-27T19:59:00+08:00",
-  snapshotLabel: "2026 年 11 月 27 日 19:59",
+  snapshot: "2026-12-04T20:00:00+08:00",
+  snapshotLabel: "2026 年 12 月 4 日 20:00",
   items: [
+    {
+      id: "n94", category: "通知", title: "烟台研究院 2027 届毕业自审至 12 月 16 日",
+      publishedAt: "2026-11-18", sortAt: "2026-12-16T00:00:00+08:00",
+      dateLabel: "毕业自审：11 月 17 日—12 月 16 日；勘误材料须于 12 月 16 日前提交",
+      audience: "烟台研究院拟于 2027 年夏季毕业的全日制在籍本科及第二学士学位学生",
+      tags: ["烟台研究院", "毕业自审", "学籍核对"],
+      background: "研究院教学部组织毕业生核准学籍信息和培养方案完成情况。",
+      summary: "学生须在本科教务管理平台毕业管理模块核对学籍信息、主修及辅修培养方案完成情况，并按原文申请勘误。",
+      action: "登录本人教务系统选择 2027 届毕业自审批次，核对后确认；有误时按原文准备材料并联系教学部门。",
+      caveat: "校外登录需 VPN；未公开具体截止小时，按当日零时保守排序。本站不收集个人学籍信息。",
+      verification: { level: "official", label: "官方原文", note: "烟台研究院 11 月 18 日页面、11 月 17 日落款全文确认对象、时段、系统与勘误要求。" },
+      sources: [{ channel: "烟台研究院", name: "2027 届毕业自审通知", url: "https://yt.cau.edu.cn/art/2026/11/18/art_43337_1146113.html" }]
+    },
     {
       id: "s05", category: "校园", title: "校级 MaaS 平台面向师生开放试运行",
       publishedAt: "2026-11-24", dateLabel: "校新闻网 11 月 24 日报道；试运行中",
@@ -124,19 +137,6 @@ window.CAU_DATA = {
       sources: [{ channel: "学校新闻网", name: "第十五届青教赛报道", url: "https://news.cau.edu.cn/zhxwnew/a45dbae7d7cf48a896eda7d72ce1fdf9.htm" }]
     },
     {
-      id: "a22", category: "活动", title: "学校消防宣传月持续至 11 月 30 日",
-      publishedAt: "2026-11-11", startAt: "2026-11-09T00:00:00+08:00", endAt: "2026-11-30T00:00:00+08:00",
-      dateLabel: "11 月 9 日启动；系列活动持续至 11 月 30 日，具体场次需回查校方安排",
-      audience: "中国农业大学师生与各单位",
-      tags: ["消防宣传月", "安全教育", "校园活动"],
-      background: "党委保卫部（保卫处）组织消防宣传月，推动师生学习自防自救。",
-      summary: "校方报道东、西区设置过实操体验区，并上线消防安全知识有奖答题；各单位同步开展隐患自查。",
-      action: "关注保卫处或所在单位后续场次通知，按实际开放安排参与安全教育和演练。",
-      caveat: "11 月 9 日报道中的现场体验不保证每天开放；原文未公开答题入口、具体场次或报名条件，本站不补造。",
-      verification: { level: "official", label: "官方原文", note: "校新闻网 11 月 11 日报道确认主办方、活动起止范围与已开展项目。" },
-      sources: [{ channel: "学校新闻网", name: "2026 年消防宣传月系列活动", url: "https://news.cau.edu.cn/zhxwnew/f524e7485d9d494ab8a9cc437fba3e7e.htm" }]
-    },
-    {
       id: "h32", category: "热点", title: "土地学院团队提出高光谱植被与土壤信号分离方法",
       publishedAt: "2026-11-09", dateLabel: "校新闻网 11 月 9 日报道",
       audience: "关注农业遥感、作物监测与土地科学的师生",
@@ -174,19 +174,6 @@ window.CAU_DATA = {
       sources: [{ channel: "校团委", name: "一二·九文艺展演通知", url: "https://youth.cau.edu.cn/art/2026/11/4/art_45078_1144385.html" }]
     },
     {
-      id: "n90", category: "通知", title: "农学院秋季研究生培养考核材料 11 月 30 日前提交",
-      publishedAt: "2026-11-03", sortAt: "2026-11-30T00:00:00+08:00",
-      dateLabel: "研究生系统材料：11 月 30 日前；各系后续成绩报送另有节点",
-      audience: "农学院达到当期考核期限或以往逾期未通过相应培养环节的研究生",
-      tags: ["农学院", "研究生", "培养考核"],
-      background: "农学院组织秋季学期博士资格考试、开题、论文进展等研究生培养环节考核。",
-      summary: "当期范围依学院附件；部分专项的开题、论文进展报告单独组织。",
-      action: "核对本人所属考核范围和系里安排，按学院要求于 11 月 30 日前在系统提交材料；逾期未通过者联系学院加入考核名单。",
-      caveat: "原文未给系统提交的具体小时，按 11 月 30 日零时保守排序；不转载考核名单。",
-      verification: { level: "official", label: "官方原文", note: "农学院 11 月 3 日原文确认对象、专项例外和材料节点。" },
-      sources: [{ channel: "农学院", name: "秋季研究生培养环节考核通知", url: "https://cab.cau.edu.cn/art/2026/11/3/art_48176_1144140.html" }]
-    },
-    {
       id: "h31", category: "热点", title: "农学院团队评估多年生作物深层土壤固碳潜力",
       publishedAt: "2026-11-06", dateLabel: "校新闻网 11 月 6 日报道",
       audience: "关注作物栽培、土壤碳汇和低碳农业的师生",
@@ -197,31 +184,6 @@ window.CAU_DATA = {
       caveat: "全球潜力是研究情景估计，不能当作已实现的碳移除量或任何地点的直接种植建议。",
       verification: { level: "official", label: "官方原文", note: "校新闻网 11 月 6 日报道确认研究团队、期刊、研究对象与情景方法。" },
       sources: [{ channel: "学校新闻网", name: "多年生作物深层固碳研究报道", url: "https://news.cau.edu.cn/kxyj/952b9ab89e6140efaaa68736f2d6f2ee.htm" }]
-    },
-    {
-      id: "n88", category: "通知", title: "水院秋季研究生培养考核进入材料提交阶段",
-      publishedAt: "2026-11-03", sortAt: "2026-11-30T00:00:00+08:00",
-      dateLabel: "逾期考核申请已过；系统材料：11 月 30 日前；缓考材料：12 月 1 日前",
-      audience: "水院当期应参加培养环节考核的研究生",
-      tags: ["水院", "研究生", "培养环节"],
-      background: "水院组织秋季学期研究生博士资格考试、开题、中期等培养环节考核。",
-      summary: "当期考核范围依学院附件；工程硕博士及交叉专项由专项单独组织。",
-      action: "核对学院原文与本人考核安排，在 11 月 30 日前提交系统材料；需缓考者按原文在 12 月 1 日前报送材料。",
-      caveat: "原文对多个节点只写“某日前”，不推断当日具体小时；附件涉及个人信息，本站不转载名单。",
-      verification: { level: "official", label: "官方原文", note: "水院 11 月 3 日原文确认考核范围和逾期、系统提交、缓考等节点。" },
-      sources: [{ channel: "水利与智能工程学院", name: "秋季研究生培养环节考核通知", url: "https://water.cau.edu.cn/art/2026/11/3/art_45241_1144193.html" }]
-    },
-    {
-      id: "h30", category: "热点", title: "赛博农人团队卫冕多多农研科技大赛冠军",
-      publishedAt: "2026-11-03", dateLabel: "大赛 10 月 30 日收官；校方 11 月 3 日报道",
-      audience: "关注智慧农业、植物工厂和学生科创竞赛的师生",
-      tags: ["水院", "智慧农业", "学生竞赛"],
-      background: "中国农大水院研究生团队参加第五届多多农研科技大赛草莓植物工厂挑战。",
-      summary: "校方报道赛博农人团队获得一等奖及“硕果先锋奖”，围绕国产 LED 植物工厂的环境控制与草莓栽培展开实践。",
-      action: "阅读校新闻网报道了解团队实践与技术路线；后续赛事报名仍须等待主办方新通知。",
-      caveat: "这是已结束赛事的成果报道，不代表新一届报名或相关技术已经普遍推广。",
-      verification: { level: "official", label: "官方原文", note: "校新闻网 11 月 3 日报道确认收官、奖项和团队构成。" },
-      sources: [{ channel: "学校新闻网", name: "赛博农人团队卫冕报道", url: "https://news.cau.edu.cn/zhxwnew/e8086542c6854ff1825812d813758b75.htm" }]
     },
     {
       id: "n72", category: "通知", title: "2027 年博士申请考核报名开放至 12 月 15 日",
@@ -285,19 +247,6 @@ window.CAU_DATA = {
       sources: [{ channel: "学校新闻网", name: "学校第五次党员代表大会报道", url: "https://news.cau.edu.cn/ttgznew/f104a750337f4952a90a0bc0109ca689.htm" }]
     },
     {
-      id: "n69", category: "通知", title: "食品学院启动 2027 年本科创新项目立项准备",
-      publishedAt: "2026-10-12", sortAt: "2026-12-01T09:00:00+08:00",
-      dateLabel: "系统申报时限待本科生院通知；12 月 1—4 日分批交材料，拟于 12 月 5 日答辩",
-      audience: "食品学院本科二、三年级有意申报创新项目的学生及院内指导教师",
-      tags: ["食品学院", "本科创新项目", "申报准备"],
-      background: "食品学院开展 2027 年国家级、北京市级和校级本科生创新项目申报立项。",
-      summary: "创新训练项目按 2—3 人组队并配备 1 名院内导师；项目执行约 1 年，学院拟于 12 月 5 日组织立项答辩。",
-      action: "先与院内导师确认选题和组队，同时等待本科生院发布系统申报时限；按学院通知准备 12 月初的材料。",
-      caveat: "校级系统填报时间尚未发布；不能把 12 月 1 日材料窗口当作系统报名截止。纸质签名须由师生本人完成。",
-      verification: { level: "official", label: "官方原文", note: "食品学院原文确认对象、组队、导师、材料窗口及系统时限待定。" },
-      sources: [{ channel: "食品科学与营养工程学院", name: "2027 年本科创新项目立项通知", url: "https://spxy.cau.edu.cn/art/2026/10/12/art_51298_1140144.html" }]
-    },
-    {
       id: "c04",
       category: "竞赛",
       title: "2026—2027 学年学科竞赛认定名单可查",
@@ -319,15 +268,15 @@ window.CAU_DATA = {
       id: "s01",
       category: "校园",
       title: "校园集市公开入口与失物招领可访问",
-      publishedAt: "2026-11-27",
-      dateLabel: "11 月 27 日复核：入口、分类与失物招领可访问",
+      publishedAt: "2026-12-04",
+      dateLabel: "12 月 4 日复核：入口、分类与失物招领可访问",
       audience: "需要校内二手交易、闲置流转与失物招领的师生",
       tags: ["校园集市", "二手交易", "隐私保护"],
       background: "中国农大校园集市提供校内二手物品、失物招领等公开信息入口。",
       summary: "本轮可访问公开入口、商品分类与失物招领；即时商品与交易详情仍需自行核实。",
       action: "需要使用时进入官方入口自行查看，优先校内当面交接并现场核验物品，警惕预付、外链和私下转账风险。",
-      caveat: "11 月 27 日仅确认公开入口可访问；单条交易、价格与对方身份须二次核验。",
-      verification: { level: "official", label: "官方入口", note: "11 月 27 日公开入口、分类与失物招领可访问；未核验个人交易。" },
+      caveat: "12 月 4 日仅确认公开入口可访问；单条交易、价格与对方身份须二次核验。",
+      verification: { level: "official", label: "官方入口", note: "12 月 4 日公开入口、分类与失物招领可访问；未核验个人交易。" },
       sources: [
         { channel: "校园集市", name: "中国农业大学校园集市", url: "https://ershou.cau.edu.cn/" }
       ]
@@ -341,6 +290,6 @@ window.CAU_DATA = {
     { name: "知乎", state: "discovery", label: "访问受限", detail: "本轮公开搜索未取得可稳定回溯并补强校方安排的正文；完整内容可能受访问限制。", url: "https://www.zhihu.com/" },
     { name: "小红书", state: "partial", label: "需要登录", detail: "本轮公开搜索未取得可稳定核验的校务正文；部分内容需要登录。", url: "https://www.xiaohongshu.com/" },
     { name: "微博", state: "partial", label: "抓取受限", detail: "可定位中国农业大学官方账号，但本轮官方时间流受 robots 限制，关键事实仍回查责任单位原文。", url: "https://weibo.com/cau1905" },
-    { name: "校园集市", state: "verified", label: "入口可访问", detail: "11 月 27 日公开入口、分类和失物招领可访问；不展示即时商品、个人联系方式、价格或交易状态。", url: "https://ershou.cau.edu.cn/" }
+    { name: "校园集市", state: "verified", label: "入口可访问", detail: "12 月 4 日公开入口、分类和失物招领可访问；不展示即时商品、个人联系方式、价格或交易状态。", url: "https://ershou.cau.edu.cn/" }
   ]
 };
