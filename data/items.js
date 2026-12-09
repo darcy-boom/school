@@ -1,7 +1,20 @@
 window.CAU_DATA = {
-  snapshot: "2026-12-04T20:00:00+08:00",
-  snapshotLabel: "2026 年 12 月 4 日 20:00",
+  snapshot: "2026-12-09T20:00:00+08:00",
+  snapshotLabel: "2026 年 12 月 9 日 20:00",
   items: [
+    {
+      id: "c14", category: "竞赛", title: "食品学院玛氏创意大赛材料 12 月 11 日中午前提交",
+      publishedAt: "2026-11-30", deadline: "2026-12-11T12:00:00+08:00",
+      dateLabel: "页面 11 月 30 日、更新正文落款 12 月 1 日；材料 12 月 11 日 12:00 前",
+      audience: "符合学院英语、成绩及其他条件的食品学院全日制本科生、研究生",
+      tags: ["食品学院", "玛氏创意大赛", "学生资助"],
+      background: "食品学院公布玛氏创意大赛更新通知。",
+      summary: "设产品创新、企业战略、食品安全三个赛道，可个人或最多 4 人组队；每人只选一个赛道和一种参赛方式。",
+      action: "核对更新原文中各年级资格，按附件准备答卷、报名表、英语证明、成绩单和简历，于截止前发至原文邮箱。",
+      caveat: "2026 级本科生适用高考英语条件；其他年级条件不同。重复赛道或方式报名无效，团队填报须遵守队长提交要求。",
+      verification: { level: "official", label: "官方原文", note: "学院更新全文确认对象、年级条件、团队人数、材料与具体小时；正文落款与页面日期分列。" },
+      sources: [{ channel: "食品学院", name: "玛氏创意大赛更新通知", url: "https://spxy.cau.edu.cn/art/2026/11/30/art_51299_1147622.html" }]
+    },
     {
       id: "n94", category: "通知", title: "烟台研究院 2027 届毕业自审至 12 月 16 日",
       publishedAt: "2026-11-18", sortAt: "2026-12-16T00:00:00+08:00",
@@ -137,18 +150,6 @@ window.CAU_DATA = {
       sources: [{ channel: "学校新闻网", name: "第十五届青教赛报道", url: "https://news.cau.edu.cn/zhxwnew/a45dbae7d7cf48a896eda7d72ce1fdf9.htm" }]
     },
     {
-      id: "h32", category: "热点", title: "土地学院团队提出高光谱植被与土壤信号分离方法",
-      publishedAt: "2026-11-09", dateLabel: "校新闻网 11 月 9 日报道",
-      audience: "关注农业遥感、作物监测与土地科学的师生",
-      tags: ["土地学院", "高光谱遥感", "植被土壤"],
-      background: "土地学院曾也鲁教授团队研究冠层遥感中植被与土壤反射信号相互影响的问题。",
-      summary: "校方报道团队提出光谱差分方法，分离植被自身、土壤单次散射和植被—土壤交互贡献，并进行受控实验与模拟评估。",
-      action: "阅读校新闻网研究解读；引用误差或应用范围时核对论文原文与实验条件。",
-      caveat: "现有报道中的性能数字来自受控实验和模拟，不能视为所有田间场景已验证。",
-      verification: { level: "official", label: "官方原文", note: "校新闻网 11 月 9 日全文确认团队、期刊、方法与验证场景。" },
-      sources: [{ channel: "学校新闻网", name: "高光谱植被土壤交互研究报道", url: "https://news.cau.edu.cn/kxyj/52bde36a5fc94c33be044229d539b3fa.htm" }]
-    },
-    {
       id: "h33", category: "热点", title: "植保学院连续六届获全国植保能力大赛团体特等奖",
       publishedAt: "2026-11-10", dateLabel: "赛事 11 月 6—7 日；校新闻网 11 月 10 日报道",
       audience: "关注植保专业实践与学生竞赛成果的师生",
@@ -159,31 +160,6 @@ window.CAU_DATA = {
       caveat: "这是已结束赛事的成果，不代表新一届已经开放报名；不转载个人参赛名单。",
       verification: { level: "official", label: "官方原文", note: "校新闻网 11 月 10 日全文确认赛期、团体奖和单项成果。" },
       sources: [{ channel: "学校新闻网", name: "植保学院能力大赛六连冠报道", url: "https://news.cau.edu.cn/zhxwnew/9a31fbd8a5614bb0b72c38da4fda2f22.htm" }]
-    },
-    {
-      id: "c10", category: "竞赛", title: "校级一二·九文艺展演拟于 12 月 7 日举行",
-      publishedAt: "2026-11-04", sortAt: "2026-12-07T18:30:00+08:00",
-      dateLabel: "展演初步拟定：12 月 7 日 18:30—20:30；后续报送节点由领队工作群通知",
-      audience: "以学院分团委为单位组队的师生；本院有意参加的学生",
-      tags: ["校团委", "一二·九", "合唱展演"],
-      background: "校团委组织以长征精神与强农报国为主题的一二·九文艺展演比赛。",
-      summary: "以分团委为单位组队，作品须包含合唱；每队 30—80 人，允许学院间联合组队。",
-      action: "有意参加者联系本院分团委了解组队；领队按校团委后续通知准备曲目和报送材料。",
-      caveat: "12 月 7 日时间、地点均为初步拟定；原文未公开统一个人报名截止，不推断当前个人名额。",
-      verification: { level: "official", label: "官方原文", note: "校团委 11 月 4 日通知确认组队方式、人数、节目要求与初步赛程。" },
-      sources: [{ channel: "校团委", name: "一二·九文艺展演通知", url: "https://youth.cau.edu.cn/art/2026/11/4/art_45078_1144385.html" }]
-    },
-    {
-      id: "h31", category: "热点", title: "农学院团队评估多年生作物深层土壤固碳潜力",
-      publishedAt: "2026-11-06", dateLabel: "校新闻网 11 月 6 日报道",
-      audience: "关注作物栽培、土壤碳汇和低碳农业的师生",
-      tags: ["农学院", "多年生作物", "深层固碳"],
-      background: "农学院曾昭海、臧华栋课题组在《科学通报》发表多年生能源作物与深层土壤固碳研究。",
-      summary: "校方报道团队综合全球田间配对观测与模型，评估多年生能源作物在非粮食耕地情景下的土壤碳积累潜力。",
-      action: "阅读校新闻网研究解读；引用量化结果时再核对论文原文与模型假设。",
-      caveat: "全球潜力是研究情景估计，不能当作已实现的碳移除量或任何地点的直接种植建议。",
-      verification: { level: "official", label: "官方原文", note: "校新闻网 11 月 6 日报道确认研究团队、期刊、研究对象与情景方法。" },
-      sources: [{ channel: "学校新闻网", name: "多年生作物深层固碳研究报道", url: "https://news.cau.edu.cn/kxyj/952b9ab89e6140efaaa68736f2d6f2ee.htm" }]
     },
     {
       id: "n72", category: "通知", title: "2027 年博士申请考核报名开放至 12 月 15 日",
