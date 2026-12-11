@@ -1,20 +1,7 @@
 window.CAU_DATA = {
-  snapshot: "2026-12-09T20:00:00+08:00",
-  snapshotLabel: "2026 年 12 月 9 日 20:00",
+  snapshot: "2026-12-11T20:05:00+08:00",
+  snapshotLabel: "2026 年 12 月 11 日 20:05",
   items: [
-    {
-      id: "c14", category: "竞赛", title: "食品学院玛氏创意大赛材料 12 月 11 日中午前提交",
-      publishedAt: "2026-11-30", deadline: "2026-12-11T12:00:00+08:00",
-      dateLabel: "页面 11 月 30 日、更新正文落款 12 月 1 日；材料 12 月 11 日 12:00 前",
-      audience: "符合学院英语、成绩及其他条件的食品学院全日制本科生、研究生",
-      tags: ["食品学院", "玛氏创意大赛", "学生资助"],
-      background: "食品学院公布玛氏创意大赛更新通知。",
-      summary: "设产品创新、企业战略、食品安全三个赛道，可个人或最多 4 人组队；每人只选一个赛道和一种参赛方式。",
-      action: "核对更新原文中各年级资格，按附件准备答卷、报名表、英语证明、成绩单和简历，于截止前发至原文邮箱。",
-      caveat: "2026 级本科生适用高考英语条件；其他年级条件不同。重复赛道或方式报名无效，团队填报须遵守队长提交要求。",
-      verification: { level: "official", label: "官方原文", note: "学院更新全文确认对象、年级条件、团队人数、材料与具体小时；正文落款与页面日期分列。" },
-      sources: [{ channel: "食品学院", name: "玛氏创意大赛更新通知", url: "https://spxy.cau.edu.cn/art/2026/11/30/art_51299_1147622.html" }]
-    },
     {
       id: "n94", category: "通知", title: "烟台研究院 2027 届毕业自审至 12 月 16 日",
       publishedAt: "2026-11-18", sortAt: "2026-12-16T00:00:00+08:00",
@@ -53,14 +40,14 @@ window.CAU_DATA = {
       sources: [{ channel: "学校新闻网", name: "纳米塑料神经毒性研究报道", url: "https://news.cau.edu.cn/kxyj/ecb2284f9b664855966dadbf27b828d0.htm" }]
     },
     {
-      id: "c13", category: "竞赛", title: "动医教师教学创新大赛院内推荐材料 12 月 10 日 17:00 前提交",
-      publishedAt: "2026-11-24", deadline: "2026-12-10T17:00:00+08:00",
-      dateLabel: "院内推荐材料：12 月 10 日 17:00；学院推荐后系统报名：12 月 29 日 17:00",
-      audience: "动物医学院符合条件的在职或正式聘用教师及团队",
+      id: "c13", category: "竞赛", title: "动医教学创新大赛获推荐教师须于 12 月 29 日前完成系统报名",
+      publishedAt: "2026-11-24", deadline: "2026-12-29T17:00:00+08:00",
+      dateLabel: "院内推荐交件已结束；获推荐后系统报名：12 月 29 日 17:00",
+      audience: "动物医学院已获学院推荐的参赛教师及团队",
       tags: ["动物医学院", "教师教学创新大赛", "院内推荐"],
       background: "动物医学院组织教师参加学校第七届教师教学创新大赛。",
       summary: "主讲教师须近 5 年对参赛本科课程授课至少 2 轮；个人或团队可参赛，团队除主讲教师外不超过 3 人。",
-      action: "按学院原文及附件核对课程、赛道和材料，12 月 10 日 17:00 前向学院提交申报书与推荐汇总表。",
+      action: "确认已获学院推荐，按原文附件流程于 12 月 29 日 17:00 前登录教师教学发展中心官网提交材料；院内交件阶段已结束。",
       caveat: "学院通知中的赛道总述与逐项列表存在不一致，本站不自行确定具体赛道；12 月 29 日是获学院推荐后的校级系统节点。",
       verification: { level: "official", label: "官方原文", note: "动物医学院 11 月 24 日全文确认对象、院内材料及校级系统节点；赛道细目须再核附件。" },
       sources: [{ channel: "动物医学院", name: "第七届教师教学创新大赛参赛通知", url: "https://cvm.cau.edu.cn/art/2026/11/24/art_41942_1147069.html" }]
@@ -126,18 +113,6 @@ window.CAU_DATA = {
       sources: [{ channel: "学校新闻网", name: "盐碱地治理技术入选报道", url: "https://news.cau.edu.cn/zhxwnew/ef50c841b6d8453c9dd02b02fe03c0c6.htm" }]
     },
     {
-      id: "h34", category: "热点", title: "资环学院团队提出河流水质多污染物政策评估路径",
-      publishedAt: "2026-11-10", dateLabel: "校新闻网 11 月 10 日报道",
-      audience: "关注农业绿色发展、河流水质与环境政策的师生",
-      tags: ["资环学院", "Nature Food", "多污染物"],
-      background: "张福锁院士团队许稳教授课题组与合作单位研究食物生产政策对河流水质的影响。",
-      summary: "校方报道团队构建 MARINA-Multi（China-2.0）模型，比较多种政策路径下营养盐、抗生素、除草剂及塑料等污染物输入。",
-      action: "阅读校新闻网解读；引用预测数值时核对论文模型、政策情景和不确定性。",
-      caveat: "2050 年结果属于模型情景预测，不是已经实现的污染物削减；各类污染物变化方向并不相同。",
-      verification: { level: "official", label: "官方原文", note: "校新闻网 11 月 10 日全文确认团队、期刊、研究范围与情景性质。" },
-      sources: [{ channel: "学校新闻网", name: "河流水质多污染物研究报道", url: "https://news.cau.edu.cn/kxyj/fa2590c388154c62a80b04dcf6890c97.htm" }]
-    },
-    {
       id: "h35", category: "热点", title: "学校第十五届青年教师教学基本功比赛完成决赛",
       publishedAt: "2026-11-14", dateLabel: "决赛 11 月 12—13 日；校新闻网 11 月 14 日报道",
       audience: "关注课程教学与青年教师发展的师生",
@@ -148,18 +123,6 @@ window.CAU_DATA = {
       caveat: "本届比赛已结束，不能作为当前报名入口；不转载获奖者完整名单。",
       verification: { level: "official", label: "官方原文", note: "校新闻网 11 月 14 日全文确认决赛日期、参赛人数与奖项。" },
       sources: [{ channel: "学校新闻网", name: "第十五届青教赛报道", url: "https://news.cau.edu.cn/zhxwnew/a45dbae7d7cf48a896eda7d72ce1fdf9.htm" }]
-    },
-    {
-      id: "h33", category: "热点", title: "植保学院连续六届获全国植保能力大赛团体特等奖",
-      publishedAt: "2026-11-10", dateLabel: "赛事 11 月 6—7 日；校新闻网 11 月 10 日报道",
-      audience: "关注植保专业实践与学生竞赛成果的师生",
-      tags: ["植保学院", "专业能力大赛", "竞赛成果"],
-      background: "第六届全国大学生植物保护专业能力大赛在贵州大学举办。",
-      summary: "校方报道植保学院获得团体总分特等奖和优秀组织奖，十个单项竞赛均有获奖，延续前五届团体特等奖成绩。",
-      action: "阅读校新闻网报道了解参赛实践；下一届报名与选拔以主办方新通知为准。",
-      caveat: "这是已结束赛事的成果，不代表新一届已经开放报名；不转载个人参赛名单。",
-      verification: { level: "official", label: "官方原文", note: "校新闻网 11 月 10 日全文确认赛期、团体奖和单项成果。" },
-      sources: [{ channel: "学校新闻网", name: "植保学院能力大赛六连冠报道", url: "https://news.cau.edu.cn/zhxwnew/9a31fbd8a5614bb0b72c38da4fda2f22.htm" }]
     },
     {
       id: "n72", category: "通知", title: "2027 年博士申请考核报名开放至 12 月 15 日",
